@@ -23,5 +23,5 @@ Can be obtained from [here](https://console.aws.amazon.com/iam/home?#security_cr
 
 If you want to use one of the goals listed above, you need to set the following environment parameters on your machine:
 
-- `process.env.AWS_ACCESS_KEY_ID`
-- `process.env.AWS_SECRET_ACCESS_KEY`
+- `AWS_ACCESS_KEY_ID`
+- `AWS_SECRET_ACCESS_KEY`
