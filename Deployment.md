@@ -11,8 +11,8 @@
   * `Default region name` **`eu-west-1`**
   * `Default ouput format` *Press enter for* **`None`**
 
-### Deploy Goals
+### Deployment Goals
 
-- `grunt app_deploy_edge`
-- `grunt app_deploy_staging`
-- `grunt app_deploy_prod`
+- `grunt app_deploy_edge` (https://wire-webapp-edge.zinfra.io/)
+- `grunt app_deploy_staging` (https://wire-webapp-staging.zinfra.io/)
+- `grunt app_deploy_prod` (https://wire-webapp-prod-next.wire.com/)
