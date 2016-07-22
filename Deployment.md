@@ -11,6 +11,10 @@
   * `Default region name` **`eu-west-1`**
   * `Default ouput format` *Press enter for* **`None`**
 
+### Security Credentials
+
+Can be obtained from [here](https://console.aws.amazon.com/iam/home?#security_credential).
+
 ### Deployment Goals
 
 - `grunt app_deploy_edge` (https://wire-webapp-edge.zinfra.io/)
