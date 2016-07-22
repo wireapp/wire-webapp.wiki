@@ -11,4 +11,8 @@
   * `Default region name` **`eu-west-1`**
   * `Default ouput format` *Press enter for* **`None`**
 
-### Deployment
+### Deploy Goals
+
+- `grunt app_deploy_edge`
+- `grunt app_deploy_staging`
+- `grunt app_deploy_prod`
