@@ -1,0 +1,14 @@
+## Amazon Web Services
+
+### Requirements
+
+1. Install [Python 2.7.x](https://www.python.org/downloads/)
+1. Install [AWS Command Line Interface (CLI)](http://aws.amazon.com/cli/) by downloading or via command-line `pip install awscli`
+1. Install [Flask](http://flask.pocoo.org) by downloading or via command-line `pip install flask`
+1. Run `aws configure` on command-line and enter the following information
+  * `AWS Access Key ID` *Will be provided by the backend team*
+  * `AWS Secret Access Key` *Will be provided by the backend team*
+  * `Default region name` **`eu-west-1`**
+  * `Default ouput format` *Press enter for* **`None`**
+
+### Deployment
