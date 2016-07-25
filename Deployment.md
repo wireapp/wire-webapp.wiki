@@ -32,3 +32,4 @@ If you want to use one of the goals listed above, you need to set the following 
 1. https://wire-webapp-dev.zinfra.io/ (safety net for "staging")
 1. https://wire-webapp-staging.zinfra.io/ (safety net for "production-next")
 1. https://wire-webapp-prod-next.wire.com/ (safety net for "production")
+1. https://app.wire.com/ (production environment)
