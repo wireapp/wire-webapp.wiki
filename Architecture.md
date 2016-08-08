@@ -21,20 +21,20 @@
 
 ### wire.app.service
 
+1. wire.app.service.announce
 1. wire.app.service.asset
 1. wire.app.service.call
+1. wire.app.service.client
 1. wire.app.service.connect
 1. wire.app.service.connect_google
+1. wire.app.service.conversation
 1. wire.app.service.cryptography
 1. wire.app.service.giphy
+1. wire.app.service.notification
 1. wire.app.service.search
 1. wire.app.service.storage
 1. wire.app.service.user
 1. wire.app.service.web_socket
-1. wire.app.service.client
-1. wire.app.service.conversation
-1. wire.app.service.notification
-1. wire.app.service.announce
 
 ### wire.app.util
 - wire.app.util.debug
