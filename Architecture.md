@@ -42,6 +42,21 @@
 
 ### wire.app.view
 
+1. wire.app.view.actions
+1. wire.app.view.archive
+1. wire.app.view.background
+1. wire.app.view.content
+1. wire.app.view.conversation_list
+1. wire.app.view.debug_view
+1. wire.app.view.loading
+1. wire.app.view.main
+1. wire.app.view.modals
+1. wire.app.view.settings
+1. wire.app.view.start_ui
+1. wire.app.view.title
+1. wire.app.view.warnings
+1. wire.app.view.welcome
+
 ## Content Security Policy (CSP)
 
 **Read more:** https://developer.mozilla.org/en-US/docs/Web/Security/CSP/CSP_policy_directives
