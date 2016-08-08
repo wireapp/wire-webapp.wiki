@@ -37,7 +37,8 @@
 1. wire.app.service.web_socket
 
 ### wire.app.util
-- wire.app.util.debug
+
+1. wire.app.util.debug
 
 ### wire.app.view
 
