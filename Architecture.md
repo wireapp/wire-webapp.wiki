@@ -1,4 +1,4 @@
-## Code
+## Top-Level Architecture
 
 ### wire.app.repository
 
