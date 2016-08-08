@@ -2,22 +2,22 @@
 
 ### wire.app.repository
 
-- wire.app.repository.announce
-- wire.app.repository.audio
-- wire.app.repository.cache
-- wire.app.repository.call_center
-- wire.app.repository.client
-- wire.app.repository.connect
-- wire.app.repository.conversation
-- wire.app.repository.cryptography
-- wire.app.repository.event
-- wire.app.repository.event_tracker
-- wire.app.repository.giphy
-- wire.app.repository.links
-- wire.app.repository.search
-- wire.app.repository.storage
-- wire.app.repository.system_notification
-- wire.app.repository.user
+1) wire.app.repository.announce
+1) wire.app.repository.audio
+1) wire.app.repository.cache
+1) wire.app.repository.call_center
+1) wire.app.repository.client
+1) wire.app.repository.connect
+1) wire.app.repository.conversation
+1) wire.app.repository.cryptography
+1) wire.app.repository.event
+1) wire.app.repository.event_tracker
+1) wire.app.repository.giphy
+1) wire.app.repository.links
+1) wire.app.repository.search
+1) wire.app.repository.storage
+1) wire.app.repository.system_notification
+1) wire.app.repository.user
 
 ### wire.app.service
 
