@@ -5,12 +5,15 @@
 
 ## Setup
 
-Create a `crowdin.yaml` file in your user directory (`~` or `%USERPROFILE%`) with the following content:
+Create a `.crowdin.yaml` file in your user directory (`~` or `%USERPROFILE%`) with the following content:
 
 **crowdin.yaml**
 ```yaml
 api_key: ...
 ```
+
+Documentation:
+- https://github.com/crowdin/crowdin-cli#split-project-configuration-and-user-credentials
 
 ## Usage
 
