@@ -12,6 +12,9 @@ Create a `.crowdin.yaml` file in your user directory (`~` or `%USERPROFILE%`) wi
 api_key: ...
 ```
 
+On Unix this can be done with:
+`echo -e "api_key: ..." >> ~/.crowdin.yaml`
+
 Documentation:
 - https://github.com/crowdin/crowdin-cli#split-project-configuration-and-user-credentials
 
