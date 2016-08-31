@@ -20,10 +20,13 @@ Documentation:
 ### If you want to add a new text
 
 - Add the `key` and `value` for the text to our `strings.coffee` file and execute `python trans.py`
-- Go to our [Crowdin page](https://crowdin.com/project/wire-cs) and translate the copy (don't forget to "approve it!)
+- Go to our [Crowdin page](https://crowdin.com/translate/wire-cs/378/en-de) and translate the copy (don't forget to "approve it!)
 - Execute `python trans.py` again
 
 ### If you want to change an existing text
 
-- Go to our [Crowdin page](https://crowdin.com/project/wire-cs) and translate the copy (don't forget to "approve it!)
+- Go to our [Crowdin page](https://crowdin.com/translate/wire-cs/378/en-de) and translate the copy (don't forget to "approve it!)
 - Execute `python trans.py` again
+
+Note:
+The `trans.py` this will upload the sources and generate `strings.coffee`, `strings-de.coffee`, `strings-xx.coffee`, etc. from Crowdin.
