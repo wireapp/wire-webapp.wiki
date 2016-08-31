@@ -1,0 +1,26 @@
+## Requirements
+
+1. Access on [Crowdin](https://crowdin.com/project/wire-cs)
+1. Installation of `crowdin-cli-py` (`pip install crowdin-cli-py` or [Download](https://sourceforge.net/projects/crowdin/))
+
+## Setup
+
+Create a `crowdin.yaml` file in your user directory (`~` or `%USERPROFILE%`) with the following content:
+
+**crowdin.yaml**
+```yaml
+api_key: ...
+```
+
+## Usage
+
+### If you want to add a new text
+
+- Add the `key` and `value` for the text to our `strings.coffee` file and execute `python trans.py`
+- Go to our [Crowdin page](https://crowdin.com/project/wire-cs) and translate the copy
+- Execute `python trans.py` again
+
+### If you want to change an existing text
+
+- Go to our [Crowdin page](https://crowdin.com/project/wire-cs) and translate the copy
+- Execute `python trans.py` again
