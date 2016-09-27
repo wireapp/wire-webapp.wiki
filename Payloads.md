@@ -53,3 +53,21 @@
 	}
 }
 ```
+
+## WebSocket
+
+### Message format on the socket
+
+```json
+ {
+ 	payload: [{
+ 		conversation: '594f0908-b9b7-40f9-a06a-45612145e64e',
+ 		time: '2016-09-27T15:35:44.625Z',
+ 		data: [Object],
+ 		from: '532af01e-1e24-4366-aacf-33b67d4ee376',
+ 		type: 'conversation.otr-message-add'
+ 	}],
+ 	transient: false,
+ 	id: '0e19f580-84c8-11e6-bfff-22000a62a54c'
+ }
+```
