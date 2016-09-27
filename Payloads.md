@@ -58,7 +58,7 @@
 
 ### Message format on the socket
 
-```json
+```javascript
  {
  	payload: [{
  		conversation: '594f0908-b9b7-40f9-a06a-45612145e64e',
