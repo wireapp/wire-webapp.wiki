@@ -1,3 +1,7 @@
+## Testing
+
+Payloads can be tested on [Swagger UI](https://staging-nginz-https.zinfra.io/swagger-ui/).
+
 ## Registration
 
 ### /clients (POST)
