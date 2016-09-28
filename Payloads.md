@@ -1,6 +1,7 @@
-## Testing
+## For interal use
 
-Payloads can be tested on [Swagger UI](https://staging-nginz-https.zinfra.io/swagger-ui/).
+- Payloads can be tested on [Swagger UI](https://staging-nginz-https.zinfra.io/swagger-ui/)
+- Our Backend API can be found [here](https://github.com/wearezeta/backend-api-docs/wiki)
 
 ## Registration
 
