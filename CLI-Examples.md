@@ -7,7 +7,8 @@ wire.app.repository.conversation.send_message('Hello World', wire.app.repository
 ```javascript
 var conversation = wire.app.repository.conversation.active_conversation();
 var text = 'Hello World';
-wire.app.repository.conversation.send_message('Hello World', conversation).then(function(gm) {
+
+wire.app.repository.conversation.send_message(text, conversation).then(function(gm) {
   console.log('You sent: ' + gm.text.content);
 });
 ```
