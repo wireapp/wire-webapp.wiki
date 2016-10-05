@@ -18,5 +18,13 @@
 ### Details
 - Once a timer is set for an ephemeral message (ephemeral message mode), this timer is remembered for all following messages (until it's reset)
 
+### Types
+
+- Asset
+- ImageAsset
+- Knock
+- Location
+- Text
+
 ### Edge Cases
 - If we receive ephemeral messages with timeouts different from the preset we specified, then we map those values to the closest value of our preset (improves compatiblity with 3rd-party clients without breaking our UX)
