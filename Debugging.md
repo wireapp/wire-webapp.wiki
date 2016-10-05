@@ -1,0 +1,1 @@
+You can enable debug logs on https://app.wire.com/, if you enter `wire.app.enable_debugging()` in your Browser's console.
