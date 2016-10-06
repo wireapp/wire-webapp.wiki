@@ -16,11 +16,11 @@
 - When an ephemeral message gets deleted, it's completly deleted (absolutely no trace in the UI, no trash can, no sender name, etc.)
 
 ### Types
-- Asset
-- ImageAsset
-- Knock
-- Location
-- Text
+- Asset (`upload_files`)
+- ImageAsset (`upload_images`)
+- Knock (`send_knock`)
+- Location (/)
+- Text (`send_message`)
 
 ### Details
 - Once a timer is set for an ephemeral message (ephemeral message mode), this timer is remembered for all following messages (until it's reset)
