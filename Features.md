@@ -18,9 +18,9 @@
 ### Types
 - Asset (`upload_files`)
 - ImageAsset (`upload_images`)
-- Knock (`send_knock`)
+- z.proto.Knock (`send_knock`)
 - Location (/)
-- Text (`send_message`)
+- z.proto.Text (`send_message`)
 
 ### Details
 - Once a timer is set for an ephemeral message (ephemeral message mode), this timer is remembered for all following messages (until it's reset)
