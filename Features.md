@@ -17,7 +17,7 @@
 
 ### Types
 - Asset (`upload_files`)
-- ImageAsset (`upload_images`)
+- z.proto.ImageAsset (`upload_images`)
 - z.proto.Knock (`send_knock`)
 - Location (/)
 - z.proto.Text (`send_message`)
