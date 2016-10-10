@@ -27,3 +27,6 @@
 
 ### Edge Cases
 - If we receive ephemeral messages with timeouts different from the preset we specified, then we map those values to the closest value of our preset (improves compatiblity with 3rd-party clients without breaking our UX)
+
+### Resources
+- http://nicomiceli.com/youtube-embed-tracking-google-analytics/
