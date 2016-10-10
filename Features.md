@@ -30,3 +30,4 @@
 
 ### Resources
 - http://nicomiceli.com/youtube-embed-tracking-google-analytics/
+- https://github.com/witstep/response-monitor.js
