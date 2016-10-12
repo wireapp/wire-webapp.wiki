@@ -40,3 +40,5 @@ boolean | false | Not an ephemeral message
 boolean | true | Ephemeral message which timed out
 string | Long.js | Ephemeral message, where the timeout hasn't been started (Long.js format)
 number | Timestamp | Ephemeral message, where the timeout is running (absolute time when message expires)
+
+- https://github.com/wireapp/wire-ios/pull/294/commits/1e47e287b2d01287bdb8151f208201f5cd2b029f
