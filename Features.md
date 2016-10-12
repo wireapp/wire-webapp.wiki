@@ -31,3 +31,12 @@
 ### Resources
 - http://nicomiceli.com/youtube-embed-tracking-google-analytics/
 - https://github.com/witstep/response-monitor.js
+
+## Implementation
+
+Type | Value | Meaning
+:---:|:---:|:---:
+boolean | false | Not an ephemeral message
+boolean | true | Ephemeral message which timed out
+string | Long.js | Ephemeral message, where the timeout hasn't been started (Long.js format)
+number | Timestamp | Ephemeral message, where the timeout is running (absolute time when message expires)
