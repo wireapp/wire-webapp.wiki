@@ -62,3 +62,18 @@
 **Read more:** https://developer.mozilla.org/en-US/docs/Web/Security/CSP/CSP_policy_directives
 
 CSP header values are defined in https://github.com/wireapp/wire-webapp/blob/dev/aws/main.py
+
+## Main Entry Points
+
+### From backend to database
+
+**z.conversation.ConversationRepository.on_conversation_event**
+- Receives new incoming events
+
+**z.cryptography.CryptographyMapper.map_generic_message**
+- Converts **Generic message** into **Database Record**
+
+### From database to view
+
+**z.conversation.EventMapper.map_json_event**
+- Converts **Database Record** into **Entity**
