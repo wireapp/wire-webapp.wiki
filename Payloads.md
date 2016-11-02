@@ -76,3 +76,24 @@
  	id: '0e19f580-84c8-11e6-bfff-22000a62a54c'
  }
 ```
+
+## Events
+
+### user.connection
+
+```json
+{
+	"connection": {
+		"status": "pending",
+		"conversation": "d561d45a-1ac1-4ec9-988d-95c9074d64b2",
+		"to": "cf3dbb707f2e-4136-a2f2-841e635661da",
+		"from": "062418ea-9b93-4d93-b59b11aba3f702d8",
+		"last_update": "2016-11-02T09:46:45.774Z",
+		"message": "Hallo Webapp Bot,\nbitte füge michals Kontakt hinzu.\nChrome Benny"
+	},
+	"user": {
+		"name": "Chrome Benny"
+	},
+	"type": "user.connection"
+}
+```
