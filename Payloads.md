@@ -81,6 +81,8 @@
 
 ### user.connection
 
+- `status`: `cancelled|pending`
+
 ```json
 {
 	"connection": {
