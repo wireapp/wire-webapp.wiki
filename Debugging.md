@@ -11,3 +11,22 @@ wire.app.service.web_socket.socket.readyState
 - **1** — conncetion established
 - **2** — in closing handshake
 - **3** — connection closed or could not open
+
+### Delete all cached data
+
+#### Delete IndexedDB
+
+**On Windows,** remove everything from here:
+
+`%USERPROFILE%\AppData\Local\Google\Chrome\User Data\Default\IndexedDB`
+
+**On Linux,** the folder is located at:
+
+`/home/[USERNAME]/.config/google-chrome/Default/IndexedDB/`
+
+**On Mac,** do the following:
+
+1. In Chrome, go to "Settings" (or "Preferences" under the Chrome menu)
+1. Click "show advanced settings" (at the bottom of the page)
+1. Go to "Privacy" > "Content Settings" > "All cookies and Site Data" > find the domain where you created the IndexedDB
+1. Hit either the "X" or click "Indexed Database" > Remove
