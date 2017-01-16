@@ -12,6 +12,8 @@ Create a `.crowdin.yaml` file in your user directory (`~` or `%USERPROFILE%`) wi
 api_key: ...
 ```
 
+The API Key can be obtained at: https://crowdin.com/project/wire-cs/settings#api
+
 On Unix this can be done with:
 `echo -e "api_key: ..." >> ~/.crowdin.yaml`
 
