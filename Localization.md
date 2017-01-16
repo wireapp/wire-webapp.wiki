@@ -1,11 +1,8 @@
-## Requirements
-
-1. Access on [Crowdin](https://crowdin.com/project/wire-cs)
-1. Installation of `crowdin-cli-py` (`pip install crowdin-cli-py` or [Download](https://sourceforge.net/projects/crowdin/))
-
 ## Setup
 
-Create a `.crowdin.yaml` file in your user directory (`~` or `%USERPROFILE%`) with the following content:
+1. Install Ruby
+1. Install [crowdin-cli](https://github.com/crowdin/crowdin-cli): `gem install crowdin-cli`
+1. Create a `keys/crowdin.yaml` and put the following:
 
 **crowdin.yaml**
 ```yaml
