@@ -15,6 +15,7 @@ Code | Type/Error | Reason
 2237 | `DecryptError.InvalidMessage`<br>Can't initialise a session from a CipherMessage. | Relates to not persisting sessions correctly. Will happen when the remote party thinks we have an initialised session, but we can't load it from our local store. However, this will only happen when we have already confirmed the session with the remote party by sending them a message. If they just send us messages without any reply, they will continue to send us PreKeyMessages instead of raw CipherMessages. This bug is caused if we already had established a session and lost (`null` or `undefined`) it.
 2521 | `DecryptError.OutdatedMessage` Outdated message | Opposite of  "Too distant future" error
 3690 | `DecryptError.RemoteIdentityChanged` Remote identity changed | Client of the user has changed without informing us (Man in the middle attack? or database conflicts on the remote side: sessions get mixed with new client)
+3836 | `z.cryptography.CryptographyError::TYPE.PREVIOUSLY_STORED`<br>Message was previously stored |
 8550 | `DecryptError.InvalidSignature`<br>Invalid signature | Session broken or out of sync. Reset the session and decryption is likely to work again!
 
 ## Cause decryption errors
