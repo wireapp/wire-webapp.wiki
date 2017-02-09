@@ -10,6 +10,7 @@ Code | Type/Error | Reason
 :---:|:---:|:---:
 1300 | `DecryptError.TooDistantFuture`<br>Message is from too distant in the future | More than 1000 messages on the receive chain were skipped
 1701 | `DecryptError.DuplicateMessage`<br>Duplicate message | Happens if an encrypted message is decrypted twice
+1778 | `RangeError`<br>Offset is outside the bounds of the DataView |  Problem at `DataView.getUint8`
 1976 | `DecryptError.InvalidMessage`<br>No matching session state. | Usually happens when we receive a message intended for another client.
 2237 | `DecryptError.InvalidMessage`<br>Can't initialise a session from a CipherMessage. | Relates to not persisting sessions correctly. Will happen when the remote party thinks we have an initialised session, but we can't load it from our local store. However, this will only happen when we have already confirmed the session with the remote party by sending them a message. If they just send us messages without any reply, they will continue to send us PreKeyMessages instead of raw CipherMessages. This bug is caused if we already had established a session and lost (`null` or `undefined`) it.
 2521 | `DecryptError.OutdatedMessage` Outdated message | Opposite of  "Too distant future" error
