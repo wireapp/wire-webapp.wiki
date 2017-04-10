@@ -9,14 +9,18 @@
 Error Code | Type/Error | Reason
 :---:|:---:|:---:
 2 (1778) | `RangeError`<br>Offset is outside the bounds of the DataView | Remote side failed to encrypt message and sends 💣
-201 (2237) | `DecryptError.InvalidMessage`<br>Can't initialise a session from a CipherMessage. | Session was not persisted correctly. Occurs when the remote party thinks we have an initialised session, but we can't load it from our local store. However, this will only happen when we have already confirmed the session with the remote party by sending them a message. If they just send us messages without any reply, they will continue to send us PreKeyMessages instead of raw CipherMessages. We prematurely deleted the session before decrypting all events.
+200 | `DecryptError`<br>Unknown message type | Remote side does not follow proteus specification
+201 (2237) | `DecryptError.InvalidMessage`<br>Can't initialise a session from a CipherMessage. | Occurs when the remote party thinks we have an initialised session, but it does not/no longer exist locally. We must have confirmed the session with the remote party by sending them a message. Until then then they continue to send us PreKeyMessages instead of CipherMessages. We prematurely deleted the session before decrypting all events.
+202 | `DecryptError.InvalidMessage`<br>Unknown message format: The message is neither a "CipherMessage" nor a "PreKeyMessage". | Remote side does not follow proteus specification
+203 | `DecryptError.PrekeyNotFound`<br>Could not delete PreKey | 
+204 (3690) | `DecryptError.RemoteIdentityChanged`<br>Remote identity changed | Client of the user has changed without informing us (Man in the middle attack? or database conflicts on the remote side: sessions get mixed with new client)
+205 (1976) | `DecryptError.InvalidMessage`<br>No matching session tag. | Usually happens when we receive a message intended for another client.
+206 | `DecryptError.InvalidSignature`<br>Decryption of a message in sync failed | Envelope mac key verification failed
+207 (8550) | `DecryptError.InvalidSignature`<br>Decryption of a newer message failed | Envelope mac key verification failed. Session broken or out of sync. Reset the session and decryption is likely to work again!
+208 (2521) | `DecryptError.OutdatedMessage`<br>Message is out of sync | Opposite of  "Too distant future" error
 209 (1701) | `DecryptError.DuplicateMessage`<br>Duplicate message | Happens if an encrypted message is decrypted twice
+210 | `DecryptError.InvalidSignature`<br>Decryption of a previous (older) message failed | Envelope mac key verification
 211 (1300) | `DecryptError.TooDistantFuture`<br>Message is from too distant in the future | More than 1000 messages on the receive chain were skipped
-1976 | `DecryptError.InvalidMessage`<br>No matching session state. | Usually happens when we receive a message intended for another client.
-2521 | `DecryptError.OutdatedMessage` Outdated message | Opposite of  "Too distant future" error
-3690 | `DecryptError.RemoteIdentityChanged` Remote identity changed | Client of the user has changed without informing us (Man in the middle attack? or database conflicts on the remote side: sessions get mixed with new client)
-3836 | `z.cryptography.CryptographyError::TYPE.PREVIOUSLY_STORED`<br>Message was previously stored |
-8550 | `DecryptError.InvalidSignature`<br>Invalid signature | Session broken or out of sync. Reset the session and decryption is likely to work again!
 
 ## Cause decryption errors
 
