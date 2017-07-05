@@ -2,7 +2,7 @@
 
 1. Install Ruby
 1. Install [crowdin-cli](https://github.com/crowdin/crowdin-cli): `gem install crowdin-cli`
-1. Create a `keys/crowdin.yaml` and put the following:
+1. Create a `keys/crowdin.yaml` in your `wire-webapp` folder and put the following:
 
 **crowdin.yaml**
 ```yaml
