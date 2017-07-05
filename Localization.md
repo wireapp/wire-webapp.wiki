@@ -21,9 +21,9 @@ Documentation:
 
 ### If you want to add a new text
 
-1. Add the `key` and `value` for the text to our `strings.coffee` file and execute `python trans.py`
+1. Add the `key` and `value` for the text to our `strings.coffee` file and execute `python bin/trans.py`
 1. Go to our [Crowdin page](https://crowdin.com/translate/wire-cs/378/en-de) and translate the copy (don't forget to "approve it!)
-1. Execute `python trans.py` again
+1. Execute `python bin/trans.py` again
 
 ### If you want to change an existing text
 
