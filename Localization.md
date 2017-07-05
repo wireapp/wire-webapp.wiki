@@ -29,7 +29,7 @@ Documentation:
 
 1. Go to our [Crowdin page](https://crowdin.com/translate/wire-cs/378/en-de) and translate the copy
 1. Approve the translation in Crowdin
-1. Execute `python trans.py` again
+1. Execute `python bin/trans.py` again
 
 Note:
 The `trans.py` this will upload the sources and generate `strings.coffee`, `strings-de.coffee`, `strings-xx.coffee`, etc. from Crowdin.
