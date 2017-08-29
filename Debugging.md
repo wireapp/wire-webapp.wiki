@@ -30,3 +30,9 @@ wire.app.service.web_socket.socket.readyState
 1. Click "show advanced settings" (at the bottom of the page)
 1. Go to "Privacy" > "Content Settings" > "All cookies and Site Data" > find the domain where you created the IndexedDB
 1. Hit either the "X" or click "Indexed Database" > Remove
+
+## Disable Web Security
+
+- "C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" --disable-web-security --user-data-dir="c:/chromedev"
+
+![image](https://user-images.githubusercontent.com/469989/29820063-6d4571b6-8cc3-11e7-8eb3-1c3df4013276.png)
