@@ -1,5 +1,11 @@
 You can enable debug logs on https://app.wire.com/, if you enter `wire.app.enable_debugging()` in your Browser's console.
 
+## Database
+
+### IndexedDB
+- https://developer.mozilla.org/de/docs/Tools/Storage_Inspector
+- chrome://indexeddb-internals/
+
 ## Connection
 
 ### Check if WebSocket is connected
