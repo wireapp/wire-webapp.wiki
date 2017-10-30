@@ -3,8 +3,13 @@ You can enable debug logs on https://app.wire.com/, if you enter `wire.app.enabl
 ## Database
 
 ### IndexedDB
+
+#### Tools
 - https://developer.mozilla.org/de/docs/Tools/Storage_Inspector
 - chrome://indexeddb-internals/
+
+#### Documentation
+- https://developers.google.com/web/ilt/pwa/working-with-indexeddb#what_is_indexeddb
 - IndexedDB is just an API: LevelDB is used as the backend database for Google Chrome's IndexedDB.
 
 ## Connection
