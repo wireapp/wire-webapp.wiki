@@ -48,3 +48,9 @@ wire.app.service.web_socket.socket.readyState
 - "C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" --disable-web-security --user-data-dir="c:/chromedev"
 
 ![image](https://user-images.githubusercontent.com/469989/29820063-6d4571b6-8cc3-11e7-8eb3-1c3df4013276.png)
+
+## Wire is opened in another tab
+
+Delete cookie "app_opened" from your Browser's Cookies:
+
+![Screenshot](https://user-images.githubusercontent.com/469989/34046814-9aaa38ea-e1ae-11e7-8ebd-9ca0d86bfc42.PNG)
