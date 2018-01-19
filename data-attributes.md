@@ -20,6 +20,7 @@ The data attributes will only be present in the staging enviroment. The `data-ui
 banner: banner-call
 click: do-sign-in
 input: enter-email
+list: list-participants
 list item: item-conversation
 modal: modal-about
 navigation: go-password-reset
