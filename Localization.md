@@ -18,17 +18,9 @@ Documentation:
 
 ## Usage
 
-### If you want to add a new text
+### Create & Update texts
 
-1. Add the `key` and `value` for the text to our `strings.coffee` file and execute `python bin/trans.py`
-1. Go to our [Crowdin page](https://crowdin.com/translate/wire-cs/378/en-de) and translate the copy (don't forget to "approve it!)
-1. Execute `python bin/trans.py` again
-
-### If you want to change an existing text
-
-1. Go to our [Crowdin page](https://crowdin.com/translate/wire-cs/378/en-de) and translate the copy
-1. Approve the translation in Crowdin
-1. Execute `python bin/trans.py` again
-
-Note:
-The `trans.py` this will upload the sources and generate `strings.coffee`, `strings-de.coffee`, `strings-xx.coffee`, etc. from Crowdin.
+1. Add an entry for the text to either [strings.js](https://github.com/wireapp/wire-webapp/blob/dev/app/script/strings.js) or [webapp.js](https://github.com/wireapp/wire-webapp/blob/dev/app/script/localization/webapp.js)
+1. Execute `yarn translate` to upload your new text
+1. Go to our [Crowdin page](https://crowdin.com/translate/wire-cs/378/en-de) and translate the copy (don't forget to "approve" it!)
+1. Execute `yarn translate` to receive the translated texts
