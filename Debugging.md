@@ -1,5 +1,18 @@
 You can enable debug logs on https://app.wire.com/, if you enter `wire.app.enable_debugging()` in your Browser's console.
 
+## Debug Snippets
+
+Get the latest 5 messages for the current conversation from the database:
+
+```javascript
+wire.app.repository.storage.storageService.db['events'].toArray(records => {
+  const messages = records.filter(events => events.conversation === wire.app.repository.conversation.active_conversation().id);
+  console.log(messages.slice(-5).reverse());
+});
+```
+
+Note: Latest message is at array index `0`.
+
 ## Database
 
 ### IndexedDB
