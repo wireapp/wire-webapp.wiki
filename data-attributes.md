@@ -34,6 +34,7 @@ visual: status-silenced
 - Elements (multiple) in lists start with `item-`
 - Elements that are used to navigate are named by the target 'go-password-reset'
 - Elements which are not clickable and just represent a visual state, start with `status-`
+- If a `data-uie` attribute is only used to locate an element, then its prefix is `element-`
 
 ### Examples
 
