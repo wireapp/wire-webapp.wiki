@@ -4,6 +4,7 @@ We use data attributes to identify elements in a webpage (independent of UI styl
 
 - The `data-uie-name` is mandatory for each element
 - The `data-uie-value` is optional and represents the current value of an element
+- The `data-uie-status` is optional and represents the current status of an element (e.g. Sent, Unsent, Incoming, Connected, etc.)
 - The `data-uie-uid` is also optional and shows the unique ID for an element (like conversation ID, user ID, ...)
 
 **Note:** If the selection by `data-uie-name` needs considerably more time than a selection by ID, then we go for an ID. 
@@ -52,6 +53,7 @@ data-uie-value="ω Club Wire"
 ```properties
 data-uie-name="item-message"
 data-uie-uid="1c0a.800122000a54004c"
+data-uie-status="unsent"
 data-uie-value="The new ping sound would be wayyyy to bright for that IMO"
 ```
 
