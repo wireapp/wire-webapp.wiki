@@ -6,7 +6,7 @@ If you want to host Wire's web application on your own servers, you can make use
 
 Variable | Required | Default | Description
 :---|:---|:---|:---
-NODE_ENV | no | production | Sets the environment operation mode. Possible values are `production` & `staging`. This setting affects the server and the delivered client.
+NODE_ENV | no | production | Sets the environment operation mode. Possible values are `production` & `development`. This setting affects the server and the delivered client.
 NODE_DEBUG | no | - | Regx for enabling logging in specific areas. E.g. `@wireapp/*`.
 PORT | no | 21080 | Sets the port the server is running on.
 APP_BASE | no | - | Specifies the user facing domain of the app.
