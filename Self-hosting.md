@@ -13,7 +13,7 @@ APP_BASE | Specifies the user facing domain of the app.
 APP_NAME | Specifies the name of the application.
 BACKEND_REST | Sets the endpoint for REST calls.
 BACKEND_WS | Sets the endpoint for the WebSocket connection.
-CSP_EXTRA_CHILD_SRC
+CSP_EXTRA_CHILD_SRC | Adds additional CSP childSrc entries.
 CSP_EXTRA_CONNECT_SRC | Adds additional CSP connectSrc entries. The default already includes `BACKEND_REST` & `BACKEND_WS`.
 CSP_EXTRA_DEFAULT_SRC | Adds additional CSP defaultSrc entries.
 CSP_EXTRA_FONT_SRC | Adds additional CSP fontSrc entries.
