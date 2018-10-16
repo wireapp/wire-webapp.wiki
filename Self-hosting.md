@@ -13,9 +13,19 @@ APP_BASE | Specifies the user facing domain of the app.
 APP_NAME | Specifies the name of the application.
 BACKEND_REST | Sets the endpoint for REST calls.
 BACKEND_WS | Sets the endpoint for the WebSocket connection.
+CSP_EXTRA_CHILD_SRC
 CSP_EXTRA_CONNECT_SRC | Adds additional CSP connectSrc entries. The default already includes `BACKEND_REST` & `BACKEND_WS`.
+CSP_EXTRA_DEFAULT_SRC | Adds additional CSP defaultSrc entries.
+CSP_EXTRA_FONT_SRC | Adds additional CSP fontSrc entries.
+CSP_EXTRA_FRAME_SRC | Adds additional CSP frameSrc entries.
 CSP_EXTRA_IMG_SRC | Adds additional CSP imgSrc entries.
+CSP_EXTRA_MANIFEST_SRC | Adds additional CSP manifestSrc entries.
+CSP_EXTRA_MEDIA_SRC | Adds additional CSP mediaSrc entries.
+CSP_EXTRA_OBJECT_SRC | Adds additional CSP objectSrc entries.
+CSP_EXTRA_PREFETCH_SRC | Adds additional CSP prefetchSrc entries.
 CSP_EXTRA_SCRIPT_SRC | Adds additional CSP scriptSrc entries.
+CSP_EXTRA_STYLE_SRC | Adds additional CSP styleSrc entries.
+CSP_EXTRA_WORKER_SRC | Adds additional CSP workerSrc entries.
 FEATURE_CHECK_CONSENT | Feature toggle for the user consent check.
 URL_ACCOUNT_BASE | Sets the host URL for the account service (password reset, account deletion, etc.).
 URL_MOBILE_BASE | Sets the host URL for the mobile client.
