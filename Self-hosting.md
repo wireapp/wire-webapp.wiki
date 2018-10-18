@@ -10,6 +10,8 @@ Variable | Required | Default | Description
 :---|:---:|:---:|:---
 APP_BASE | | | Specifies the user facing domain of the app, e.g. `https://app.wire.com/`
 APP_NAME | | | Specifies the name of the application, e.g. `Webapp`
+ANALYTICS_API_KEY | | | Sets the tracking API key.
+RAYGUN_API_KEY | | | Sets the Raygun error reporting API key.
 BACKEND_REST | X | | Sets the endpoint for backend REST calls, e.g. `https://staging-nginz-https.zinfra.io` (**Note:** URL DOES NOT end with a trailing slash)
 BACKEND_WS | X | | Sets the endpoint for the WebSocket connection, e.g. `wss://staging-nginz-ssl.zinfra.io` (**Note:** URL DOES NOT end with a trailing slash)
 FEATURE_CHECK_CONSENT | | true | Feature toggle for the user consent check. Can be set to `true` or `false`.
