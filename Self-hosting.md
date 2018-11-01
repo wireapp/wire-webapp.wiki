@@ -14,6 +14,7 @@ ANALYTICS_API_KEY | | | Sets the tracking API key.
 RAYGUN_API_KEY | | | Sets the Raygun error reporting API key.
 BACKEND_REST | X | | Sets the endpoint for backend REST calls, e.g. `https://staging-nginz-https.zinfra.io` (**Note:** URL DOES NOT end with a trailing slash)
 BACKEND_WS | X | | Sets the endpoint for the WebSocket connection, e.g. `wss://staging-nginz-ssl.zinfra.io` (**Note:** URL DOES NOT end with a trailing slash)
+ENFORCE_HTTPS | | true | Wether the server should enforce HTTPS.
 FEATURE_CHECK_CONSENT | | true | Feature toggle for the user consent check. Can be set to `true` or `false`.
 FEATURE_ENABLE_DEBUG | | false | Feature toggle for debug utils. Can be set to `true` or `false`.
 NODE_DEBUG | | | Used to decide which module will print debug information, e.g. `@wireapp/*`. [Read more](https://nodejs.org/docs/latest/api/util.html#util_util_debuglog_section)
