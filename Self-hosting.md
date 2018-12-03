@@ -24,6 +24,7 @@ URL_ACCOUNT_BASE | | | Sets the host URL for the account service (password reset
 URL_MOBILE_BASE | | | Sets the host URL for the mobile client
 URL_TEAMS_BASE | | | Sets the host URL for the team settings service, e.g. `https://teams.wire.com`
 URL_WEBSITE_BASE | | | Sets the host URL for the website, e.g. `https://wire.com`
+GOOGLE_WEBMASTER_ID | | | Sets the verification ID for Google webmasters.
 
 ### Content Security Policy
 
