@@ -16,7 +16,9 @@ BACKEND_REST | X | | Sets the endpoint for backend REST calls, e.g. `https://sta
 BACKEND_WS | X | | Sets the endpoint for the WebSocket connection, e.g. `wss://staging-nginz-ssl.zinfra.io`
 ENFORCE_HTTPS | | true | Wether the server should enforce HTTPS.
 FEATURE_CHECK_CONSENT | | true | Feature toggle for the user consent check. Can be set to `true` or `false`.
+FEATURE_ENABLE_ACCOUNT_REGISTRATION | | true | Feature toggle for account registration. Can be set to `true` or `false`.
 FEATURE_ENABLE_DEBUG | | false | Feature toggle for debug utils. Can be set to `true` or `false`.
+FEATURE_SHOW_LOADING_INFORMATION | | false | Feature toggle for additional application loading information. Can be set to `true` or `false`.
 NODE_DEBUG | | | Used to decide which module will print debug information, e.g. `@wireapp/*`. [Read more](https://nodejs.org/docs/latest/api/util.html#util_util_debuglog_section)
 NODE_ENV | | production | Sets the environment operation mode. Possible values are `production` & `development`. This setting affects the server behaviour and the web client bundling. If set to `development`, all custom environment variables will be deactivated. [Read more](http://expressjs.com/en/advanced/best-practice-performance.html#set-node_env-to-production)
 PORT | | 21080 | Sets the port the server is running on.
