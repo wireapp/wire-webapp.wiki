@@ -24,7 +24,10 @@ NODE_ENV | | production | Sets the environment operation mode. Possible values a
 PORT | | 21080 | Sets the port the server is running on.
 URL_ACCOUNT_BASE | | | Sets the host URL for the account service (password reset, account deletion, etc.), e.g. `https://account.wire.com`
 URL_MOBILE_BASE | | | Sets the host URL for the mobile client
+URL_PRIVACY_POLICY | | | Sets the URL for the privacy policy
 URL_TEAMS_BASE | | | Sets the host URL for the team settings service, e.g. `https://teams.wire.com`
+URL_TERMS_OF_USE_PERSONAL | | | Sets the URL for the personal terms of use
+URL_TERMS_OF_USE_TEAMS | | | Sets the URL for the teams terms of use
 URL_WEBSITE_BASE | | | Sets the host URL for the website, e.g. `https://wire.com`
 GOOGLE_WEBMASTER_ID | | | Sets the verification ID for Google webmasters.
 
