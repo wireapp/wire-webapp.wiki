@@ -28,6 +28,7 @@ PORT | | 21080 | Sets the port the server is running on.
 URL_ACCOUNT_BASE | | | Sets the host URL for the account service (password reset, account deletion, etc.), e.g. `https://account.wire.com`
 URL_MOBILE_BASE | | | Sets the host URL for the mobile client
 URL_PRIVACY_POLICY | | | Sets the URL for the privacy policy
+URL_SUPPORT_BASE | | | Sets the URL for the support website
 URL_TEAMS_BASE | | | Sets the host URL for the team settings service, e.g. `https://teams.wire.com`
 URL_TERMS_OF_USE_PERSONAL | | | Sets the URL for the personal terms of use
 URL_TERMS_OF_USE_TEAMS | | | Sets the URL for the teams terms of use
