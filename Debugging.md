@@ -13,6 +13,16 @@ wire.app.repository.storage.storageService.db['events'].toArray(records => {
 
 Note: Latest message is at array index `0`.
 
+## Link Previews
+
+Since link previews cannot be generated directly in the webapp (due to CORS constraints), we have a way to generate fake link previews when a message with a link is send.
+
+To enable this behavior, in the console, run 
+
+```javascript
+wire.app.util.debug.enableLinkPreviews()
+```
+
 ## Database
 
 ### IndexedDB
