@@ -23,6 +23,8 @@ To enable this behavior, in the console, run
 wire.app.util.debug.enableLinkPreviews()
 ```
 
+The next message you are going to send (that contains a URL), will generate a fake link preview.
+
 ## Database
 
 ### IndexedDB
