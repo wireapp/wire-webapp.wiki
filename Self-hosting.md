@@ -19,6 +19,7 @@ FEATURE_CHECK_CONSENT | | true | Feature toggle for the user consent check. Can 
 FEATURE_ENABLE_ACCOUNT_REGISTRATION | | true | Feature toggle for account registration. Can be set to `true` or `false`.
 FEATURE_ENABLE_DEBUG | | false | Feature toggle for debug utils. Can be set to `true` or `false`.
 FEATURE_PERSIST_TEMPORARY_CLIENTS | | true | Wether the temporary clients should use `IndexedDB`. If set to `false`, they will use an in-memory database.
+FEATURE_DEFAULT_LOGIN_TEMPORARY_DEVICE | | false| Wether the pre-select a temporary client on login page.
 FEATURE_ENABLE_PHONE_LOGIN | | true | Feature toggle for the log in with phone number. Can be set to `true` or `false`.
 FEATURE_ENABLE_SSO | | true | Feature toggle for the log in via Single Sign On. Can be set to `true` or `false`.
 FEATURE_ENABLE_USERNAME_LOGIN | | true | Feature toggle for the log in with a username. Can be set to `true` or `false`.
