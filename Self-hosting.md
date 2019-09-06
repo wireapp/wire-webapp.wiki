@@ -15,6 +15,8 @@ RAYGUN_API_KEY | | | Sets the Raygun error reporting API key.
 BACKEND_REST | X | | Sets the endpoint for backend REST calls, e.g. `https://staging-nginz-https.zinfra.io`
 BACKEND_WS | X | | Sets the endpoint for the WebSocket connection, e.g. `wss://staging-nginz-ssl.zinfra.io`
 ENFORCE_HTTPS | | true | Wether the server should enforce HTTPS.
+FEATURE_APPLOCK_SCHEDULED_TIMEOUT | | | Time in seconds after the last unlock which forces the app to lock.
+FEATURE_APPLOCK_UNFOCUS_TIMEOUT | | | Time in seconds after which the unfocused app locks and asks for the passphrase. Setting this also enables this feature for the app.
 FEATURE_CHECK_CONSENT | | true | Feature toggle for the user consent check. Can be set to `true` or `false`.
 FEATURE_ENABLE_ACCOUNT_REGISTRATION | | true | Feature toggle for account registration. Can be set to `true` or `false`.
 FEATURE_ENABLE_DEBUG | | false | Feature toggle for debug utils. Can be set to `true` or `false`.
