@@ -22,7 +22,7 @@ Error Code | Type/Error | Reason
 210 | `DecryptError.InvalidSignature`<br>Decryption of a previous (older) message failed | Envelope mac key verification
 211 (1300) | `DecryptError.TooDistantFuture`<br>Message is from too distant in the future | More than 1000 messages on the receive chain were skipped
 213 | `DecryptError.InvalidMessage`<br>Sender failed to encrypt a message. | 
-300 | `DecryptError.InvalidMessage`<br>'The received message was too big.' |
+300 | `DecryptError.InvalidMessage`<br>The received message was too big. |
 
 ## Cause decryption errors
 
