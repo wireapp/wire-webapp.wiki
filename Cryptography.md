@@ -8,7 +8,7 @@
 
 Error Code | Type/Error | Reason
 :---:|:---:|:---:
-2 (1778) | `RangeError`<br>Offset is outside the bounds of the DataView | Remote side failed to encrypt message and sends 💣
+2 (1778) | `RangeError`<br>Offset is outside the bounds of the DataView | Remote side failed to decrypt our message and sends 💣
 200 | `DecryptError`<br>Unknown message type | Remote side does not follow proteus specification
 201 (2237) | `DecryptError.InvalidMessage`<br>Can't initialise a session from a CipherMessage. | Occurs when the remote party thinks we have an initialised session, but it does not/no longer exist locally. We must have confirmed the session with the remote party by sending them a message. Until then then they continue to send us PreKeyMessages instead of CipherMessages. We prematurely deleted the session before decrypting all events.
 202 | `DecryptError.InvalidMessage`<br>Unknown message format: The message is neither a "CipherMessage" nor a "PreKeyMessage". | Remote side does not follow proteus specification
