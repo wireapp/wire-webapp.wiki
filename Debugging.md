@@ -1,4 +1,9 @@
-You can enable debug logs on https://app.wire.com/, if you enter `wire.app.enable_debugging()` in your Browser's console.
+## Enable Debugging logs
+
+You can enable debug logs on https://app.wire.com/ do the following:
+
+1. Enter `window.localStorage.debug="@wireapp/*"` in JS Console
+1. Refresh Browser window
 
 ## Debug Snippets
 
