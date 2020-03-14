@@ -3,12 +3,13 @@
 ### Requirements
 
 1. Install Python 3.7 (comes with `pip`
-1. Run `pip install awsebcli --upgrade --user`
+1. Run `pip install awscli`
 1. Run `aws configure` on command-line and enter the following information
   * `AWS Access Key ID` *Will be provided by the backend team*
   * `AWS Secret Access Key` *Will be provided by the backend team*
   * `Default region name` **`eu-west-1`**
   * `Default ouput format` *Press enter for* **`None`**
+1. Run `pip install awsebcli --upgrade --user`
 
 ### Security Credentials
 
