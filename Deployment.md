@@ -7,7 +7,7 @@
 1. Run `aws configure` on command-line and enter the following information
   * `AWS Access Key ID` *Will be provided by the backend team*
   * `AWS Secret Access Key` *Will be provided by the backend team*
-  * `Default region name` **`eu-west-1`**
+  * `Default region name` **`eu-central-1`**
   * `Default ouput format` *Press enter for* **`None`**
 1. Run `pip install awsebcli --upgrade --user`
 
