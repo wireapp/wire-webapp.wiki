@@ -2,7 +2,15 @@
 
 ### Requirements
 
-1. Install Python 3.7 (comes with `pip`
+**EB CLI 3.17.1 (Python 3.7.3)**
+1. Install Python 3.7
+1. Start "cmd" with Admin access
+1. Run "pip install awsebcli"
+1. Add "%USERPROFILE%\AppData\Roaming\Python\Python37\Scripts" to "%PATH%"
+1. Restart "cmd"
+1. Run "eb --version" to test
+
+1. Install Python 3.7 (comes with `pip`)
 1. Run `pip install awscli`
 1. Run `aws configure` on command-line and enter the following information
   * `AWS Access Key ID` *Will be provided by the backend team*
