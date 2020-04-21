@@ -20,7 +20,8 @@ Error Code | Type/Error | Reason
 208 (2521) | `DecryptError.OutdatedMessage`<br>Message is out of sync | Opposite of  "Too distant future" error
 209 (1701) | `DecryptError.DuplicateMessage`<br>Duplicate message | Happens if an encrypted message is decrypted twice
 210 | `DecryptError.InvalidSignature`<br>Decryption of a previous (older) message failed | Envelope mac key verification
-211 (1300) | `DecryptError.TooDistantFuture`<br>Message is from too distant in the future | More than 1000 messages on the receive chain were skipped
+211 (1300) | `DecryptError.TooDistantFuture`<br>Message is from too distant in the future | More than 1000 messages at the beginning of the receive chain were skipped
+212 | `DecryptError.TooDistantFuture`<br>Message is from too distant in the future | More than 1000 messages on the receive chain were skipped
 213 | `DecryptError.InvalidMessage`<br>Sender failed to encrypt a message. | Error on receiver side when remote side sends a `💣`
 300 | `DecryptError.InvalidMessage`<br>The received message was too big. |
 
