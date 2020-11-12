@@ -13,5 +13,14 @@
 
 ### For migrating existing icons use:
 ```javascript
-dangerouslySetInnerHTML={{__html: SVGProvider['example-icon']?.documentElement?.innerHTML}}
+<svg
+  viewBox="0 0 32 32"
+  css={{
+    '& > path': {
+      fill: 'rgba(141, 152, 159, 0.24)',
+    },
+    width: [AVATAR_SIZE.LARGE, AVATAR_SIZE.X_LARGE].includes(size) ? '32px' : '60%',
+  }}
+  dangerouslySetInnerHTML={{__html: SVGProvider['service-icon']?.documentElement?.innerHTML}}
+></svg>
 ```
