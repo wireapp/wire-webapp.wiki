@@ -10,3 +10,8 @@
 - Component prop interfaces should be named `${ComponentName}Props`
 - Component prop interfaces should be exported
 - Every migrated component must have tests
+
+### For migrating existing icons use:
+```javascript
+dangerouslySetInnerHTML={{__html: SVGProvider['example-icon']?.documentElement?.innerHTML}}
+```
