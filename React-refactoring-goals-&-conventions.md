@@ -14,13 +14,7 @@
 ### For migrating existing icons use:
 ```javascript
 <svg
-  viewBox="0 0 32 32"
-  css={{
-    '& > path': {
-      fill: 'rgba(141, 152, 159, 0.24)',
-    },
-    width: [AVATAR_SIZE.LARGE, AVATAR_SIZE.X_LARGE].includes(size) ? '32px' : '60%',
-  }}
-  dangerouslySetInnerHTML={{__html: SVGProvider['service-icon']?.documentElement?.innerHTML}}
+  viewBox="0 0 16 16"
+  dangerouslySetInnerHTML={{__html: SVGProvider['mic-off-icon']?.documentElement?.innerHTML}}
 ></svg>
 ```
