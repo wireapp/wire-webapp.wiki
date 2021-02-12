@@ -18,3 +18,31 @@
   dangerouslySetInnerHTML={{__html: SVGProvider['mic-off-icon']?.documentElement?.innerHTML}}
 ></svg>
 ```
+
+## Examples
+
+### Refactor `element as HTMLElement`
+
+**Knockout**
+
+```js
+viewModel: {
+  createViewModel(params: MediaButtonProps, {element}: ko.components.ComponentInfo): MediaButtonComponent {
+    return new MediaButtonComponent(params, element as HTMLElement);
+  }
+}
+```
+
+**React**
+
+```tsx
+const MediaButton: React.FC<MediaButtonProps> = (props: MediaButtonProps) => {
+  const element = useRef<HTMLElement>();
+
+  return (
+    <>
+      { /* ... */ }
+    </>
+  );
+}
+```
