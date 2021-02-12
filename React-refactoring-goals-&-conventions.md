@@ -60,3 +60,19 @@ const isPlaying = ko.observable(false);
 ```tsx
 const [isPlaying, setIsPlaying] = useState<boolean>(false);
 ```
+
+### Refactor `<!-- ko if -->`
+
+**Knockout**
+
+```html
+<!-- ko if: isUploaded() -->
+  <div>Uploaded</div>
+<!-- /ko -->
+```
+
+**React**
+
+```tsx
+{ isUploaded() && <div>Uploaded</div> }
+```
