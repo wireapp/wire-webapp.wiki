@@ -102,3 +102,17 @@ useEffect(() => {
   };
 }, [mediaElement]);
 ```
+
+### Refactor `css class`
+
+**Knockout**
+
+```html
+<div class="media-button media-button-play"></div>
+```
+
+**React**
+
+```tsx
+<div className="media-button media-button-play"></div>
+```
