@@ -164,3 +164,39 @@ registerReactComponent('legal-hold-dot', {
   template: '<div data-bind="react: {conversation, isPending: ko.unwrap(isPending), large, legalHoldModal}"></div>',
 });
 ```
+
+### Refactor `Params`
+
+- `Params` will be renamed to `Props`
+- All parameters that have a value of `ko.PureComputed` or `ko.observable` will become plain properties
+- Properties, which become plain properties, must be unwrapped in the `template` definition when using `registerReactComponent`
+
+**Knockout**
+
+```ts
+interface Params {
+  asset: FileAsset;
+  cancel?: () => void;
+  large: boolean;
+  pause?: () => void;
+  play?: () => void;
+  src: HTMLMediaElement;
+  transferState: ko.PureComputed<AssetTransferState>;
+  uploadProgress: ko.PureComputed<number>;
+}
+```
+
+**React**
+
+```ts
+interface MediaButtonProps {
+  asset: FileAsset;
+  cancel?: () => void;
+  large: boolean;
+  pause?: () => void;
+  play: () => void;
+  src: HTMLMediaElement;
+  transferState: AssetTransferState;
+  uploadProgress: number;
+}
+```
