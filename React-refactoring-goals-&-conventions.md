@@ -225,3 +225,21 @@ interface MediaButtonProps {
   uploadProgress: number;
 }
 ```
+
+### Refactor icons
+
+**Knockout**
+
+```html
+<read-icon class="panel__action-item__icon"></read-icon>
+```
+
+**React**
+
+```tsx
+import NamedIcon from './NamedIcon';
+
+// ...
+
+<NamedIcon width={16} height={12} name="read-icon" />
+```
