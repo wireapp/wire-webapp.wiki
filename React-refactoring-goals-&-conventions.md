@@ -38,12 +38,7 @@ viewModel: {
 ```tsx
 const MediaButton: React.FC<MediaButtonProps> = (props: MediaButtonProps) => {
   const element = useRef<HTMLElement>();
-
-  return (
-    <>
-      { /* ... */ }
-    </>
-  );
+  // ...
 }
 ```
 
@@ -75,4 +70,35 @@ const [isPlaying, setIsPlaying] = useState<boolean>(false);
 
 ```tsx
 { isUploaded() && <div>Uploaded</div> }
+```
+
+### Refactor `addEventListener` & `removeEventListener`
+
+**Knockout**
+
+```ts
+constructor() {
+  // ...
+  this.mediaElement.addEventListener('playing', this.onPlay);
+  this.mediaElement.addEventListener('pause', this.onPause);
+}
+
+readonly dispose = () => {
+  this.mediaElement.removeEventListener('playing', this.onPlay);
+  this.mediaElement.removeEventListener('pause', this.onPause);
+};
+```
+
+**React**
+
+```tsx
+useEffect(() => {
+  mediaElement.addEventListener('playing', onPlay);
+  mediaElement.addEventListener('pause', onPause);
+
+  return () => {
+    mediaElement.removeEventListener('playing', onPlay);
+    mediaElement.removeEventListener('pause', onPause);
+  };
+}, [mediaElement]);
 ```
