@@ -46,3 +46,17 @@ const MediaButton: React.FC<MediaButtonProps> = (props: MediaButtonProps) => {
   );
 }
 ```
+
+### Refactor `ko.observable`
+
+**Knockout**
+
+```js
+const isPlaying = ko.observable(false);
+```
+
+**React**
+
+```tsx
+const [isPlaying, setIsPlaying] = useState<boolean>(false);
+```
