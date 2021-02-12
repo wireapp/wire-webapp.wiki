@@ -194,6 +194,7 @@ registerReactComponent<LegalHoldDotProps>('legal-hold-dot', {
 - `Params` will be renamed to `Props`
 - All parameters that have a value of `ko.PureComputed` or `ko.observable` will become plain properties
 - Properties, which become plain properties, must be unwrapped in the `template` definition when using `registerReactComponent`
+- `Props` have to be exported to be used with the `TestPage` class
 
 **Knockout**
 
