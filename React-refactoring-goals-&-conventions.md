@@ -130,3 +130,33 @@ useEffect(() => {
 ```tsx
 <div onClick={onClickPlay}></div>
 ```
+
+### Refactor `ko.components.register`
+
+**Knockout**
+
+```ts
+ko.components.register('legal-hold-dot', {
+  template: `
+    <div>
+      <!-- ko if: isPending() -->
+        <pending-icon></pending-icon>
+      <!-- /ko -->
+      <!-- ... -->
+    </div>
+    `,
+  viewModel: function (params): void {
+    // ...
+  },
+});
+```
+
+**React**
+
+```tsx
+registerReactComponent('legal-hold-dot', {
+  component: LegalHoldDot,
+  optionalParams: ['conversation', 'isPending', 'large', 'legalHoldModal'],
+  template: '<div data-bind="react: {conversation, isPending: ko.unwrap(isPending), large, legalHoldModal}"></div>',
+});
+```
