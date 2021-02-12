@@ -25,7 +25,7 @@
 
 **Knockout**
 
-```js
+```ts
 viewModel: {
   createViewModel(params: MediaButtonProps, {element}: ko.components.ComponentInfo): MediaButtonComponent {
     return new MediaButtonComponent(params, element as HTMLElement);
@@ -51,7 +51,7 @@ const MediaButton: React.FC<MediaButtonProps> = (props: MediaButtonProps) => {
 
 **Knockout**
 
-```js
+```ts
 const isPlaying = ko.observable(false);
 ```
 
