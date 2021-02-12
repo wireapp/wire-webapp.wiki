@@ -121,6 +121,30 @@ useEffect(() => {
 <div className="media-button media-button-play"></div>
 ```
 
+### Refactor `data-bind="css"`
+
+**Knockout**
+
+```html
+<div class="legal-hold-dot" data-bind="css: {'legal-hold-dot--active': !isPending(), 'legal-hold-dot--interactive': isInteractive, 'legal-hold-dot--large': large}"></div>
+```
+
+**React**
+
+```tsx
+import cx from 'classnames';
+
+// ...
+
+<div
+  className={cx('legal-hold-dot', {
+    'legal-hold-dot--active': !isPending,
+    'legal-hold-dot--interactive': isInteractive,
+    'legal-hold-dot--large': large,
+  })}
+/>
+```
+
 ### Refactor `data-bind="click"`
 
 **Knockout**
