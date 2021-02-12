@@ -158,7 +158,7 @@ ko.components.register('legal-hold-dot', {
 **React**
 
 ```tsx
-registerReactComponent('legal-hold-dot', {
+registerReactComponent<LegalHoldDotProps>('legal-hold-dot', {
   component: LegalHoldDot,
   optionalParams: ['conversation', 'isPending', 'large', 'legalHoldModal'],
   template: '<div data-bind="react: {conversation, isPending: ko.unwrap(isPending), large, legalHoldModal}"></div>',
