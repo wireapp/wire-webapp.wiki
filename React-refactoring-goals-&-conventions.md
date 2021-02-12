@@ -116,3 +116,17 @@ useEffect(() => {
 ```tsx
 <div className="media-button media-button-play"></div>
 ```
+
+### Refactor `data-bind="click"`
+
+**Knockout**
+
+```html
+<div data-bind="click: onClickPlay"></div>
+```
+
+**React**
+
+```tsx
+<div onClick={onClickPlay}></div>
+```
