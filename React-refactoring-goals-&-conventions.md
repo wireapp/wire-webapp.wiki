@@ -1,3 +1,4 @@
+## Conventions
 
 - Optional knockout params must be specified in `registerReactComponent` `optionalParams`
 - Params need to be unwrapped in the `registerReactComponent` `template`
@@ -11,7 +12,10 @@
 - Component prop interfaces should be exported
 - Every migrated component must have tests
 
-### For migrating existing icons use:
+## Best Practices
+
+### Migrating icons
+
 ```javascript
 <svg
   viewBox="0 0 16 16"
