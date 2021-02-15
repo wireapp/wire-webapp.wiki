@@ -1,5 +1,7 @@
 ## Conventions
 
+### Turning Knockout components into React components
+
 - Optional knockout params must be specified in `registerReactComponent` `optionalParams`
 - Params need to be unwrapped in the `registerReactComponent` `template`
 - Params should be unwrapped with `ko.unwrap`
@@ -11,6 +13,15 @@
 - Component prop interfaces should be named `${ComponentName}Props`
 - Component prop interfaces should be exported
 - Every migrated component must have tests
+
+### Writing tests
+
+- Every component should have a test with the name `Component.test.tsx` next to the component (i.e. [LegalHoldDot.tsx](https://github.com/wireapp/wire-webapp/blob/2021-02-04-staging.0/src/script/components/LegalHoldDot.tsx) & [LegalHoldDot.test.tsx](https://github.com/wireapp/wire-webapp/blob/2021-02-04-staging.0/src/script/components/LegalHoldDot.test.tsx))
+- Every test extends a `TestPage` to create utility methods to access your component (i.e. finding it, clicking it, reading its values, etc.)
+- Adding a `data-uie-name` attribute (should be unique to your component's name!) to your component and accessing it via a CSS selector (i.e. `this.get('[data-uie-name="legal-hold-dot-pending-icon"]')`) is the easiest way to "find" your component in a test
+- A test page is typed with the properties of your component (that's why you always should export `Props` of your React component), so that it can instantiate your component with different props for a test run
+- Basic tests include rendering your component with different props and accessing (through the extended `TestPage`'s util methods) the component afterwards to check that the props are properly rendered
+- Advanced tests simulate events (i.e. `videoElement.dispatchEvent(new Event('pause'));`) to assert state updates of a component
 
 ## Best Practices
 
