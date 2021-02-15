@@ -22,6 +22,8 @@
 - A test page is typed with the properties of your component (that's why you always should export `Props` of your React component), so that it can instantiate your component with different props for a test run
 - Basic tests include rendering your component with different props and accessing (through the extended `TestPage`'s util methods) the component afterwards to check that the props are properly rendered
 - Advanced tests simulate events (i.e. `videoElement.dispatchEvent(new Event('pause'));`) to assert state updates of a component
+- The test should aim to test *behavior* of the component
+- The test should not share state with other testcases. Favor functions that create a state over reusing existing state.
 
 ## Best Practices
 
