@@ -14,7 +14,7 @@
 - Component prop interfaces should be exported
 - Every migrated component must have tests
 
-### Writing tests
+### Writing tests for migrated React components
 
 - Every component should have a test with the name `Component.test.tsx` next to the component (i.e. [LegalHoldDot.tsx](https://github.com/wireapp/wire-webapp/blob/2021-02-04-staging.0/src/script/components/LegalHoldDot.tsx) & [LegalHoldDot.test.tsx](https://github.com/wireapp/wire-webapp/blob/2021-02-04-staging.0/src/script/components/LegalHoldDot.test.tsx))
 - Every test extends a `TestPage` to create utility methods to access your component (i.e. finding it, clicking it, reading its values, etc.)
