@@ -38,7 +38,8 @@
 
 ## Example PRs
 
-- [Migrate legal hold dot component to React](https://github.com/wireapp/wire-webapp/pull/10329/files)
+- [Migrate LegalHoldDot to React](https://github.com/wireapp/wire-webapp/pull/10329/files)
+- [Migrate SeekBar to React](https://github.com/wireapp/wire-webapp/pull/10387/files)
 
 ## Examples
 
