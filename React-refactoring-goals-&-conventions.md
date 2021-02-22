@@ -38,7 +38,7 @@
 
 ## Example PRs
 
-- [Migrate LegalHoldDot to React](https://github.com/wireapp/wire-webapp/pull/10329/files)
+- [Migrate LegalHoldDot to React](https://github.com/wireapp/wire-webapp/pull/10329/files) (_simple "leaf" component_)
 - [Migrate SeekBar to React](https://github.com/wireapp/wire-webapp/pull/10387/files) (_component with event listeners_)
 
 ## Examples
