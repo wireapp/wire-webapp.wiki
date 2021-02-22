@@ -36,6 +36,10 @@
 ></svg>
 ```
 
+## Example PRs
+
+- [Migrate legal hold dot component to React](https://github.com/wireapp/wire-webapp/pull/10329/files)
+
 ## Examples
 
 ### Refactor `element as HTMLElement`
