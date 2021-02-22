@@ -261,3 +261,7 @@ import NamedIcon from './NamedIcon';
 
 <NamedIcon width={16} height={12} name="read-icon" />
 ```
+
+## Common Errors
+
+> Invalid value for prop `data-uie-value` on <div> tag. Either remove it from the element, or pass a string or number value to keep it in the DOM. 
