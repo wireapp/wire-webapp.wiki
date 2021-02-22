@@ -264,4 +264,14 @@ import NamedIcon from './NamedIcon';
 
 ## Common Errors
 
-> Invalid value for prop `data-uie-value` on <div> tag. Either remove it from the element, or pass a string or number value to keep it in the DOM. 
+```
+Invalid value for prop `data-uie-value` on <div> tag. Either remove it from the element, or pass a string or number value to keep it in the DOM.
+```
+
+**Problem:**
+
+```
+<div data-uie-value={user.name}></div>
+```  
+
+In the above case, the `name` property was `undefined` and not always guaranteed which was a problem because it is expected to be a `string`.
