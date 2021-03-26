@@ -25,17 +25,6 @@
 - The test should aim to test *behavior* not implementation of the component
 - The test should not share state with other testcases. Favor functions that create a state over reusing existing state.
 
-## Best Practices
-
-### Migrating icons
-
-```javascript
-<svg
-  viewBox="0 0 16 16"
-  dangerouslySetInnerHTML={{__html: SVGProvider['mic-off-icon']?.documentElement?.innerHTML}}
-></svg>
-```
-
 ## Example PRs
 
 - [Migrate LegalHoldDot to React](https://github.com/wireapp/wire-webapp/pull/10329/files) (_simple "leaf" component_)
@@ -261,6 +250,15 @@ import NamedIcon from './NamedIcon';
 // ...
 
 <NamedIcon width={16} height={12} name="read-icon" />
+```
+
+### Migrating SVGs
+
+```javascript
+<svg
+  viewBox="0 0 16 16"
+  dangerouslySetInnerHTML={{__html: SVGProvider['mic-off-icon']?.documentElement?.innerHTML}}
+></svg>
 ```
 
 ## Common Errors
