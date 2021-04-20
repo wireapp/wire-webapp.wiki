@@ -189,7 +189,7 @@ ko.components.register('legal-hold-dot', {
 
 **React**
 
-```tsx
+```ts
 registerReactComponent<LegalHoldDotProps>('legal-hold-dot', {
   component: LegalHoldDot,
   optionalParams: ['conversation', 'isPending', 'large', 'legalHoldModal'],
@@ -234,6 +234,72 @@ interface MediaButtonProps {
 }
 ```
 
+### Handling subscribables
+
+- `useKoSubscribable` always returns current value
+- `useKoSubscribableCallback` always calls callback function with current value
+
+**Knockout**
+
+```html
+<div data-bind="text: user.name()"></div>
+```
+
+**React**
+
+```tsx
+import {useKoSubscribable} from 'Util/ComponentUtil';
+
+const Comp = ({user}) => {
+  const name = useKoSubscribable(user.name, 'defaultName');
+
+  return <div>{name}</div>
+}
+```
+
+```tsx
+import {useKoSubscribableCallback} from 'Util/ComponentUtil';
+
+const Comp = ({user}) => {
+  const [bigName, setBigName] = useState('');
+  const name = useKoSubscribableCallback(user.name, name => setBigName(name.toUpperCase()));
+
+  return <div>{bigName}</div>
+}
+```
+
+### Handling multiple subscribable child props
+
+- `useKoSubscribable` does **not** update subscription if "root"-prop changes
+- e.g. `useKoSubscribable(user.name)` does not update if `user` changes, subscription stays on the original `user`
+- `useKoSubscribableChildren` takes root and names of child props to watch, updates if root changes
+
+**Knockout**
+
+```html
+<div>
+  <div data-bind="text: user.name()"></div>
+  <div data-bind="text: user.phone()"></div>
+</div>
+```
+
+**React**
+
+```tsx
+import {useKoSubscribableChildren} from 'Util/ComponentUtil';
+
+const Comp = ({user}) => {
+  const {name, phone} = useKoSubscribableChildren(user, ['name', 'phone']);
+
+  return (
+    <div>
+      <div>{name}</div>
+      <div>{phone}</div>
+    </div>
+  )
+}
+```
+
 ### Refactor icons
 
 **Knockout**
@@ -254,7 +320,7 @@ import NamedIcon from './NamedIcon';
 
 ### Migrating SVGs
 
-```javascript
+```tsx
 <svg
   viewBox="0 0 16 16"
   dangerouslySetInnerHTML={{__html: SVGProvider['mic-off-icon']?.documentElement?.innerHTML}}
@@ -269,7 +335,7 @@ Invalid value for prop `data-uie-value` on <div> tag. Either remove it from the 
 
 **Problem:**
 
-```
+```tsx
 <div data-uie-value={user.name}></div>
 ```  
 
