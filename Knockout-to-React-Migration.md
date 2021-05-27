@@ -31,6 +31,29 @@
 - [Migrate SeekBar to React](https://github.com/wireapp/wire-webapp/pull/10387/files) (_component with event listeners_)
 - [Migrate TopPeople to React](https://github.com/wireapp/wire-webapp/pull/10615/files) (_component with `useKoSubscribable`_)
 
+## Skeleton React Component (TSX)
+
+```tsx
+import React from 'react';
+import {registerReactComponent} from 'Util/ComponentUtil';
+
+interface UserInputProps {
+  
+}
+
+const UserInput: React.FC<UserInputProps> = (props: UserInputProps) => {
+  return (<></>);
+}
+
+export default UserInput;
+
+registerReactComponent<UserInputProps>('user-input', {
+  component: UserInput,
+  // optionalParams: [],
+  template: '<div data-bind="react: {}"></div>',
+});
+```
+
 ## Examples
 
 ### Refactor `element as HTMLElement`
