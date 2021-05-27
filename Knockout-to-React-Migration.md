@@ -77,6 +77,24 @@ const MediaButton: React.FC<MediaButtonProps> = (props: MediaButtonProps) => {
 }
 ```
 
+### Refactor `$(...)`
+
+**Knockout**
+
+```ts
+const inputElement = $(element).find('.search-input');
+```
+
+**React**
+
+```tsx
+const inputElement = useRef<HTMLInputElement>();
+
+return (
+  <input className="search-input" ref={inputElement} />
+);
+```
+
 ### Refactor `ko.observable`
 
 **Knockout**
