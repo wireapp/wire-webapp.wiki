@@ -25,7 +25,7 @@
 - The test should aim to test *behavior* not implementation of the component
 - The test should not share state with other testcases. Favor functions that create a state over reusing existing state.
 
-## Example PRs
+## Example PRs / Best Practices
 
 - [Migrate LegalHoldDot to React](https://github.com/wireapp/wire-webapp/pull/10329/files) (_simple "leaf" component_)
 - [Migrate SeekBar to React](https://github.com/wireapp/wire-webapp/pull/10387/files) (_component with event listeners_)
