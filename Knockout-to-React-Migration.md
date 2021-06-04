@@ -125,6 +125,24 @@ const [isPlaying, setIsPlaying] = useState<boolean>(false);
 { isUploaded() && <div>Uploaded</div> }
 ```
 
+### Refactor `<!-- ko foreach -->`
+
+**Knockout**
+
+```html
+<!-- ko foreach: selectedUsers -->
+  <span data-bind="text: name()"></span>
+<!-- /ko -->
+```
+
+**React**
+
+```tsx
+{selectedUsers.map(({name}) => (
+  <span data-bind="text: name"></span>
+))}
+```
+
 ### Refactor `addEventListener` & `removeEventListener`
 
 **Knockout**
