@@ -138,8 +138,8 @@ const [isPlaying, setIsPlaying] = useState<boolean>(false);
 **React**
 
 ```tsx
-{selectedUsers.map(({name}) => (
-  <span data-bind="text: name"></span>
+{selectedUsers.map(({name}, index) => (
+  <span key={index}>${name}</span>
 ))}
 ```
 
