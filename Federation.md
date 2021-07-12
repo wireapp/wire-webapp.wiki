@@ -12,3 +12,16 @@ BACKEND_WS="wss://nginz-ssl.anta.wire.link"
 FEATURE_ENABLE_FEDERATION="true"
 FEATURE_FEDERATION_DOMAIN="anta.wire.link"
 ```
+
+**In Code:**
+
+```typescript
+Config.getConfig().FEATURE.ENABLE_FEDERATION
+Config.getConfig().FEATURE.FEDERATION_DOMAIN
+```
+
+**Polishing comments:**
+
+```
+// TODO Federation fix
+```
