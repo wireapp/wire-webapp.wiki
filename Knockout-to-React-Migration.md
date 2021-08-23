@@ -30,6 +30,8 @@
 - [Migrate LegalHoldDot to React](https://github.com/wireapp/wire-webapp/pull/10329/files) (_simple "leaf" component_)
 - [Migrate SeekBar to React](https://github.com/wireapp/wire-webapp/pull/10387/files) (_component with event listeners_)
 - [Migrate TopPeople to React](https://github.com/wireapp/wire-webapp/pull/10615/files) (_component with `useKoSubscribable`_)
+- [Creating a test that uses a feature flag](https://github.com/wireapp/wire-webapp/pull/11737/files) (_mimic 
+ `Config.getConfig().FEATURE.ENABLE_FEDERATION`_)
 
 ## Skeleton React Component (TSX)
 
