@@ -2,17 +2,16 @@
 
 ### Turning Knockout components into React components
 
-- Optional knockout params must be specified in `registerReactComponent` `optionalParams`
-- Params need to be unwrapped in the `registerReactComponent` `template`
-- Params should be unwrapped with `ko.unwrap`
-- CSS should be moved into the React components where possible
-- Styles should be created via the `css` prop (not the `style` property)
-- CSS mixins should be moved to `Util/CSSMixin`
-- `CSSMixin`s must return `CSSObject`
+- Params need to be unwrapped in the `registerReactComponent` `template` using `ko.unwrap`
 - Components should be `default` exported
 - Component prop interfaces should be named `${ComponentName}Props`
 - Component prop interfaces should be exported
 - Every migrated component must have tests
+
+- CSS should be moved into the React components where possible
+- Styles should be created via the `css` prop (not the `style` property)
+- CSS mixins should be moved to `Util/CSSMixin`
+- `CSSMixin`s must return `CSSObject`
 
 ### Writing tests for migrated React components
 
@@ -29,7 +28,6 @@
 
 - [Migrate LegalHoldDot to React](https://github.com/wireapp/wire-webapp/pull/10329/files) (_simple "leaf" component_)
 - [Migrate SeekBar to React](https://github.com/wireapp/wire-webapp/pull/10387/files) (_component with event listeners_)
-- [Migrate TopPeople to React](https://github.com/wireapp/wire-webapp/pull/10615/files) (_component with `useKoSubscribable`_)
 - [Creating a test that uses a feature flag](https://github.com/wireapp/wire-webapp/pull/11737/files) (_mimic 
  `Config.getConfig().FEATURE.ENABLE_FEDERATION`_)
 
@@ -39,19 +37,16 @@
 import React from 'react';
 import {registerReactComponent} from 'Util/ComponentUtil';
 
-interface UserInputProps {
-  
+interface CustomComponentProps {}
+
+const CustomComponent: React.FC<CustomComponentProps> = (props: CustomComponentProps) => {
+  return <div>Custom Component</div>;
 }
 
-const UserInput: React.FC<UserInputProps> = (props: UserInputProps) => {
-  return (<></>);
-}
+export default CustomComponent;
 
-export default UserInput;
-
-registerReactComponent<UserInputProps>('user-input', {
-  component: UserInput,
-  // optionalParams: [],
+registerReactComponent<CustomComponentProps>('custom-component', {
+  component: CustomComponent,
   template: '<div data-bind="react: {}"></div>',
 });
 ```
@@ -116,7 +111,7 @@ const [isPlaying, setIsPlaying] = useState<boolean>(false);
 **Knockout**
 
 ```html
-<!-- ko if: isUploaded() -->
+<!-- ko if: isUploaded -->
   <div>Uploaded</div>
 <!-- /ko -->
 ```
@@ -124,7 +119,7 @@ const [isPlaying, setIsPlaying] = useState<boolean>(false);
 **React**
 
 ```tsx
-{ isUploaded() && <div>Uploaded</div> }
+{ isUploaded && <div>Uploaded</div> }
 ```
 
 ### Refactor `<!-- ko foreach -->`
@@ -140,8 +135,8 @@ const [isPlaying, setIsPlaying] = useState<boolean>(false);
 **React**
 
 ```tsx
-{selectedUsers.map(({name}, index) => (
-  <span key={index}>${name}</span>
+{selectedUsers.map(({name, id}) => (
+  <span key={id}>{name}</span>
 ))}
 ```
 
@@ -166,12 +161,12 @@ readonly dispose = () => {
 
 ```tsx
 useEffect(() => {
-  mediaElement.addEventListener('playing', onPlay);
-  mediaElement.addEventListener('pause', onPause);
+  mediaElement?.addEventListener('playing', onPlay);
+  mediaElement?.addEventListener('pause', onPause);
 
   return () => {
-    mediaElement.removeEventListener('playing', onPlay);
-    mediaElement.removeEventListener('pause', onPause);
+    mediaElement?.removeEventListener('playing', onPlay);
+    mediaElement?.removeEventListener('pause', onPause);
   };
 }, [mediaElement]);
 ```
@@ -251,9 +246,8 @@ ko.components.register('legal-hold-dot', {
 **React**
 
 ```ts
-registerReactComponent<LegalHoldDotProps>('legal-hold-dot', {
+registerReactComponent('legal-hold-dot', {
   component: LegalHoldDot,
-  optionalParams: ['conversation', 'isPending', 'large', 'legalHoldModal'],
   template: '<div data-bind="react: {conversation, isPending: ko.unwrap(isPending), large, legalHoldModal}"></div>',
 });
 ```
@@ -261,8 +255,8 @@ registerReactComponent<LegalHoldDotProps>('legal-hold-dot', {
 ### Refactor `Params`
 
 - `Params` will be renamed to `Props`
-- All parameters that have a value of `ko.PureComputed` or `ko.observable` will become plain properties
-- Properties, which become plain properties, must be unwrapped in the `template` definition when using `registerReactComponent`
+- All parameters that are of type `ko.Subscribable` have to become plain properties
+- to make them plain properties, they must be unwrapped in the `template` definition when using `registerReactComponent`
 - `Props` have to be exported to be used with the `TestPage` class
 
 **Knockout**
@@ -293,47 +287,30 @@ interface MediaButtonProps {
   transferState: AssetTransferState;
   uploadProgress: number;
 }
+
+...
+registerReactComponent('componentname', {
+  component: ...,
+
+  template: `<div 
+  data-bind="react: {
+    asset, 
+    cancel, 
+    large, 
+    pause, 
+    play, 
+    src, 
+    transferState: ko.unwrap(transferState), 
+    uploadProgress: ko.unwrap(uploadProgress)
+  }"></div>`,
+
+})
 ```
 
-### Handling subscribables
+### Handling subscribable child props
 
-- `useKoSubscribable` always returns current value
-- `useKoSubscribableCallback` always calls callback function with current value
-
-**Knockout**
-
-```html
-<div data-bind="text: user.name()"></div>
-```
-
-**React**
-
-```tsx
-import {useKoSubscribable} from 'Util/ComponentUtil';
-
-const Comp = ({user}) => {
-  const name = useKoSubscribable(user.name, 'defaultName');
-
-  return <div>{name}</div>
-}
-```
-
-```tsx
-import {useKoSubscribableCallback} from 'Util/ComponentUtil';
-
-const Comp = ({user}) => {
-  const [bigName, setBigName] = useState('');
-  const name = useKoSubscribableCallback(user.name, name => setBigName(name.toUpperCase()));
-
-  return <div>{bigName}</div>
-}
-```
-
-### Handling multiple subscribable child props
-
-- `useKoSubscribable` does **not** update subscription if "root"-prop changes
-- e.g. `useKoSubscribable(user.name)` does not update if `user` changes, subscription stays on the original `user`
 - `useKoSubscribableChildren` takes root and names of child props to watch, updates if root changes
+- It subscribes to child value changes and always returns the latest value
 
 **Knockout**
 
@@ -372,11 +349,16 @@ const Comp = ({user}) => {
 **React**
 
 ```tsx
-import NamedIcon from './NamedIcon';
+import Icon from 'Components/Icon';
 
 // ...
 
-<NamedIcon width={16} height={12} name="read-icon" />
+<Icon name="read-icon" className="panel__action-item__icon" />
+
+// or
+
+<Icon.Read className="panel__action-item__icon" />
+
 ```
 
 ### Migrating SVGs
