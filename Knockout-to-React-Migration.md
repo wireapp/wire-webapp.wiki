@@ -33,6 +33,38 @@
 
 ## Skeleton React Component (TSX)
 
+### Preferred technique (`registerStaticReactComponent`). 
+
+The `registerStaticReactComponent` should be preferred when possible (instead of `registerReactComponent`). This method has better performance and will avoid many useless and costly full re-renders.
+
+```tsx
+import React from 'react';
+import {registerStaticReactComponent} from 'Util/ComponentUtil';
+
+const Component = (props) => {}
+
+registerStaticReactComponent('component-name', Component);
+
+/* As opposed to:
+registerReactComponent('component-name', {  
+  component: CustomComponent,
+  template: '<div data-bind="react: {prop1, prop2}"></div>',
+}
+*/
+```
+
+A `Static` component is a component that does not need props update from the knockout world. 
+Say you have a component instantiation like this in ko templates
+```html
+<component-name params='user: user'></component-name>
+```
+
+If the `user` observable is **not going to emit anything during the lifetime of the component** or if **`user` is not an observable**, you can safely use `registerStaticReactComponent`. 
+
+If in doubt, better use `registerReactComponent` and evaluate later if `registerStaticReactComponent` can actually be used. 
+
+### Deprecated technique (still needed for components that need props update from knockout)
+
 ```tsx
 import React from 'react';
 import {registerReactComponent} from 'Util/ComponentUtil';
